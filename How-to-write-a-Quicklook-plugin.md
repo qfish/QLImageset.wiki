@@ -1,5 +1,5 @@
 ## Development Guide:
-* [Apple Quicklook Programming Guide](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/Quicklook_Programming_Guide/Introduction/Introduction.html )
+* [Apple Quick Look Programming Guide](https://developer.apple.com/library/mac/documentation/UserExperience/Conceptual/Quicklook_Programming_Guide/Introduction/Introduction.html )
 
 ## UTIs
 
